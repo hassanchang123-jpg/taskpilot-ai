@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskPilot AI</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <header class="header">
+            <h1>🤖 TaskPilot AI</h1>
+            <p>Your intelligent multi-agent assistant</p>
+        </header>
+
+        <main class="chat-container">
+
+            <div class="chat-actions">
+                <button id="clear-chat" onclick="clearChat()">🗑 Clear Chat</button>
+                <button id="load-history" onclick="loadHistory()">📜 Load History</button>
+            </div>
+
+            <div id="chat-box" class="chat-box">
+                <div class="message assistant">
+                    Hello! I'm TaskPilot AI. How can I help you today?
+                </div>
+            </div>
+
+            <div class="input-area">
+                <input
+                    type="text"
+                    id="user-input"
+                    placeholder="Ask TaskPilot anything..."
+                >
+                <button id="send-button" onclick="sendMessage()">Send</button>
+            </div>
+
+        </main>
+
+        <footer>
+            <p>Powered by FastAPI and Ollama</p>
+        </footer>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
+    <script src="/static/script.js"></script>
+
+</body>
+</html>
